@@ -12,6 +12,7 @@
 <p align="center">
   <a href="https://rulpi.netlify.app/"><img src="https://img.shields.io/badge/Portfolio-rulpi.netlify.app-7F00FF?style=for-the-badge&logo=netlify&logoColor=white" alt="Portfolio" /></a>
   <a href="https://www.linkedin.com/in/tahlamuna-rulpi-1ab164227"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="https://x.com/_rulpi_"><img src="https://img.shields.io/badge/X-@__rulpi__-000000?style=for-the-badge&logo=x&logoColor=white" alt="X" /></a>
   <img src="https://komarev.com/ghpvc/?username=TahRulpi&style=for-the-badge&color=blueviolet&label=Profile+Views" alt="Profile views" />
 </p>
 
